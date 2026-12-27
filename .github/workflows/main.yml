@@ -28,7 +28,7 @@ jobs:
           persist-credentials: false
 
       - name: Install Zola
-        uses: taiki-e/install-action@86f7a0ffb25f40114606501a311ebcfaf882ea32 # v2.88.0
+        uses: taiki-e/install-action@f3a5dec8ce3745cc672898b7480dc5425573cb87 # v2.91.8
         with:
           tool: zola@0.22.1
 
